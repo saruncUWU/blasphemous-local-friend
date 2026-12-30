@@ -1,0 +1,19 @@
+# Python / IDE
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.tmp/
+.test-tmp/
+
+# Failed pip installs sometimes leave temp folders in the project root.
+pip-*/
+tmp*/
+
+# Local-only data: screenshots, logs, cache, reports, reviews
+data/
+
+# Local environment
+.env
+*.log
+.DS_Store

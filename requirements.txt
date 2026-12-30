@@ -1,0 +1,7 @@
+# Blasphemous 2 Local Friend - Python 3.12
+ollama>=0.5,<1
+Pillow>=10
+numpy>=1.26
+mss>=9
+PyYAML>=6
+keyboard>=0.13.5
